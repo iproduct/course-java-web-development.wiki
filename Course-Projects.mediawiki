@@ -14,7 +14,7 @@ All '''Users''' should have following common attributes:
 * ''username'' - string 2 to 15 characters long - word characters only;
 * ''password'' - string 8 to 15 characters long, at least one digit, one capital letter, and one sign different than letter or digit;
 * ''gender'' - ''MALE'' / ''FEMALE'' enumeration;
-* ''user role'' - ''READER'' or ''ADMIN'' enumeration;
+* ''role'' - ''READER'' or ''ADMIN'' enumeration;
 * ''picture'' of the user (optional)- valid URL, if missing should ne substituted with an avatar according to the gender;
 * ''metadata'' (optional) - string up to 512 characters long;
 * ''status'' - validity status of the user account (''ACTIVE'', ''CHANGE_PASSWORD'' - should change password on login, ''SUSPENDED'', or ''DEACTIVATED'');
