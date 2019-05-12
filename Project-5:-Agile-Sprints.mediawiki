@@ -41,6 +41,24 @@ Each '''Project''' has the following structure:
 * ''title'' - string 2 to 120 characters long;
 * ''description'' (optional) - string 10 - 2500 characters long, supporting '''[https://www.markdownguide.org/basic-syntax/ Markdown syntax]''';
 * ''manager'' - the ''ProjectManager'' responsible for the project;
+* ''developers'' - developers implementing the ''Project'';
+* ''currentSprint'' - the ''Sprint'' entity representing the currently active ''Sprint'';
+* ''previousSprintResults'' - the completion results for previous ''Sprints'' in the ''Project'', including ''TaskResults'';
+* ''tasksPlanned" - list of ''Task'' entities planned, but not yet completed;
+* ''tags'' - string including comma separated tags, allowing to find the ''Publication'' by quick search;
+* ''created'' (generated automatically) - time stamp of the moment the entity was created;
+* ''modified'' (generated automatically) - time stamp of the moment the entity was last modified;
+
+Each '''Sprint''' has the following structure:
+* ''id'' (generated automatically) - long number;
+* ''startDate'' - start date for the sprint;
+* ''endDate'' - end date for the sprint;
+* ''duration'' - integer, number of working days;
+* ''description'' (optional) - string 10 - 2500 characters long, supporting '''[https://www.markdownguide.org/basic-syntax/ Markdown syntax]''';
+* ''manager'' - the ''ProjectManager'' responsible for the sprint;
+* ''developers'' - developers participating in the ''Sprint'';
+* ''tasks'' - the ''Sprint'' entity representing the currently active ''Sprint'';
+* ''previousSprintResults'' - the completion results for previous ''Sprints'' in the ''Project'';
 * ''tags'' - string including comma separated tags, allowing to find the ''Publication'' by quick search;
 * ''created'' (generated automatically) - time stamp of the moment the entity was created;
 * ''modified'' (generated automatically) - time stamp of the moment the entity was last modified;
