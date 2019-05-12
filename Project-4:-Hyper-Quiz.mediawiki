@@ -18,7 +18,7 @@ All '''Users''' should have following common attributes:
 * ''modified'' (generated automatically) - time stamp of the moment the user account was last modified;
 
 Additionally, the '''Players''' should have following attributes:
-* ''results'' - list of all ''Results'' from ''Quizzes'' the ''Player'' has taken;
+* ''results'' - list of all ''QuizResults'' from ''Quizzes'' the ''Player'' has taken;
 * ''overallScore'' - integer number representing ''Player's'' experience (sum of all scores form ''Quizzes'' taken), to be transformed to ''Rank'' enumeration, using formula chosen by you.
 
 The '''Administrators''' should have in addition to the User's attributes, the following fields:
@@ -28,7 +28,7 @@ The '''Administrators''' should have in addition to the User's attributes, the f
 The ''Players'' should be able to manage their own personal data and change their passwords. The ''Administrators'' should be able to manage all ''User's'' data, except their passwords. The IDs of all entities should be generated automatically and should NOT be changeable;
 
 
-All ''Users'' should be able to add, browse, search, and play ''Quizzes''. The ''Results'' of different ''Players'' should be presented and compared using a ''leader dashboard'' for each ''Quiz''.  ''Administrators'' can add and play the ''Quizzes'' but their results are not remembered permanently, nor they participate in the ''Quiz leader dashboards''.
+All ''Users'' should be able to add, browse, search, and play ''Quizzes''. The ''QuizResults'' of different ''Players'' should be presented and compared using a ''leader dashboard'' for each ''Quiz''.  ''Administrators'' can add and play the ''Quizzes'' but their ''QuizResults'' are not remembered permanently, nor they participate in the ''Quiz leader dashboards''.
 
 All users should be able to signal (report) suspicious ''Quizzes'', and ''Administrators'' should be able to block such ''Quizzes'' temporarily, until compliance with site policies is established (all such communication will happen by email, outside of the ''Hyper Quiz'' system).
 
@@ -61,6 +61,13 @@ Each '''Answer''' has the following structure:
 * ''text'' - string 2 - 150 characters long, supporting '''[https://www.markdownguide.org/basic-syntax/ Markdown syntax]''';
 * ''picture'' (optional) - if the ''Answer'' includes picture, valid URL;
 * ''score'' - integer number (could be negative too);
+* ''created'' (generated automatically) - time stamp of the moment the entity was created;
+* ''modified'' (generated automatically) - time stamp of the moment the entity was last modified;
+
+Each '''QuizResult''' has the following structure:
+* ''id'' (generated automatically) - long number;
+* ''quiz'' - reference to the ''Quiz'' taken;
+* ''score'' - integer number (sum of ''Answer'' scores for all answered questions);
 * ''created'' (generated automatically) - time stamp of the moment the entity was created;
 * ''modified'' (generated automatically) - time stamp of the moment the entity was last modified;
 
