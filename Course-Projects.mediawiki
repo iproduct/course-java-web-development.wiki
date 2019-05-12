@@ -17,20 +17,25 @@ All '''Users''' should have following common attributes:
 * ''user role'' - ''READER'' or ''ADMIN'' enumeration;
 * ''picture'' of the user (optional)- valid URL, if missing should ne substituted with an avatar according to the gender;
 * ''metadata'' (optional) - string up to 512 characters long;
-* ''status'' - validity status of the user account (''FIRST_LOGIN'' - should change password, ''ACTIVE'', ''SUSPENDED'', or ''DEACTIVATED'');
+* ''status'' - validity status of the user account (''ACTIVE'', ''CHANGE_PASSWORD'' - should change password on login, ''SUSPENDED'', or ''DEACTIVATED'');
 * ''created'' (generated automatically) - time stamp of the moment the user account was created;
 * ''modified'' (generated automatically) - time stamp of the moment the user account was last modified;
 
 Additionally, the '''Readers''' should have following attributes:
-* booksRead - a list of IDs of all books the reader has already read and commented;
-* friends - a list of user IDs of all friends, the user want to share his comments with;
+* ''booksRead'' - a list of IDs of all books the reader has already read and commented;
+* ''friends'' - a list of user IDs of all friends, the user want to share his comments with;
 
 The '''Administrators''' should have in addition to the User's attributes, the following fields:
-* booksAdded - a list of IDs of all books the administrator has added to the library;
+* ''booksAdded'' - a list of IDs of all books the administrator has added to the library;
 
 
 The ''Readers'' should be able to manage their own personal data and change their passwords. The ''Administrators'' should be able to manage all user's data, except their passwords. The IDs of all entities should be generated automatically and should NOT be changeable;
 
+The Administrators should be able to add new ''Books''. The ''Books'' have the following structure:
+* ''id'' (generated automatically) - long number;
+* ''title'' - string 2 to 120 characters long;
+* ''authors'' - list of IDs of all ''Authors'';
+* ''description'' (optional) - string 20 - 2500 characters long, supporting '''[https://www.markdownguide.org/basic-syntax/ Markdown syntax]''';
 
 
 
