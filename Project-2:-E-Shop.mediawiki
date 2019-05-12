@@ -4,8 +4,7 @@ The main goal of the project is to implement a ''web application'' allowing the 
 
 All '''Users''' should have following common attributes:
 * ''id'' (generated automatically) - long number;
-* ''firstName'' - string 2 to 15 characters long;
-* ''lastName'' - string 2 to 15 characters long;
+* ''name'' - string 2 to 50 characters long;
 * ''email'' - should be valid email address;
 * ''username'' - string 2 to 15 characters long - word characters only;
 * ''password'' - string 8 to 15 characters long, at least one digit, one capital letter, and one sign different than letter or digit;
@@ -18,6 +17,9 @@ All '''Users''' should have following common attributes:
 * ''modified'' (generated automatically) - time stamp of the moment the user account was last modified;
 
 Additionally, the '''Customers''' should have following attributes:
+* ''type'' - enumeration ''PERSON'', ''CORPORATE'';
+* ''ssnVat'' - SSN of the physical persons or, ID (VAT) number of the corporate customers, string 9 to 16 characters long;
+* ''address'' - the address of the ''Customer'', string 10 to 250 characters long;
 * ''orders'' - list of all ''Orders'' the ''Customer'' has already purchased;
 * ''comments'' - list of all ''Comments'' the ''Customer'' has shared;
 
@@ -37,18 +39,25 @@ The ''Administrators'' should be able to add new ''Products'' and fulfill or can
 * ''modified'' (generated automatically) - time stamp of the moment the entity was last modified;
 
 
-Each '''Section''' should have the following attributes:
+Each '''Position''' should have the following attributes:
 * ''id'' (generated automatically) - long number;
-* ''publicationId'' - the Id of the ''Publication'' the ''Section'' belongs to;
-* ''title'' - string 2 to 120 characters long;
-* ''description'' (optional) - string 20 - 2500 characters long, supporting '''[https://www.markdownguide.org/basic-syntax/ Markdown syntax]''';
-* ''tags'' - string including comma separated tags, allowing to find the entity by quick search;
-* ''type'' - enumeration including ''INTRODUCTION'', ''CHAPTER'', ''TOC'',''INDEX'', and ''SUB_SECTION'';
-* ''url'' (optional) - the URL of the section, could be relative to the ''Publication'' URL;
-* ''startPage'' (optional) - the start page of the section in case of printed resource;
-* ''endPage'' (optional) - the end page of the section in case of printed resource;
-* ''subSections'' (optional) - list of ''Section'' entities, that are sub-sections of the current ''Section''; ''' !!! ADVANCED: Implement it only if you have enough time'''
-* ''comments'' (optional) - the list of ''Comments'' about the current ''Section'';
+* ''order'' - the ''Order'' this ''Position'' belongs to;
+* ''product'' - the ''Product'' ordered;
+* ''quantity'' - real number, the quantity of the ''Product'' purchased;
+* ''price'' (optional) - real number with double precision, should be taken from ''Product'' entity, if missing;
+* ''created'' (generated automatically) - time stamp of the moment the entity was created;
+* ''modified'' (generated automatically) - time stamp of the moment the entity was last modified;
+
+
+Each '''Product''' should have the following attributes:
+* ''id'' (generated automatically) - long number;
+* ''name'' - the name of the 'Product'', string 2 to 50 characters long;
+* ''description'' - string 5 - 2500 characters long, supporting '''[https://www.markdownguide.org/basic-syntax/ Markdown syntax]''';
+* ''price'' - real number with double precision;
+* ''isPromoted'' - boolean, ''true'' if product is currently in promotion campaign, false by default; 
+* ''promotionPercentage'' (optional) - real number with double precision, the percentage of promotion price discount;
+* ''unit'' - enumeration of ''PCS'' (pieces), ''KG'' (kilograms), ''M'' (meters), ''L'' (liters), ''PCS'' by default;
+* ''comments'' (optional) - list of ''Customer'' comments about the ''Product'';
 * ''created'' (generated automatically) - time stamp of the moment the entity was created;
 * ''modified'' (generated automatically) - time stamp of the moment the entity was last modified;
 
