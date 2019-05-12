@@ -13,7 +13,6 @@ All '''Users''' should have following common attributes:
 * ''picture'' of the user (optional)- valid URL, if missing should ne substituted with an avatar according to the gender;
 * ''status'' - validity status of the user account (''ACTIVE'', ''CHANGE_PASSWORD'' - should change password on login, ''SUSPENDED'', or ''DEACTIVATED'');
 * ''metadata'' (optional) - string up to 512 characters long;
-* ''comments'' - list of ''Users'' own 'Comments'';
 * ''created'' (generated automatically) - time stamp of the moment the user account was created;
 * ''modified'' (generated automatically) - time stamp of the moment the user account was last modified;
 
@@ -63,7 +62,7 @@ Each '''Product''' should have the following attributes:
 * ''created'' (generated automatically) - time stamp of the moment the entity was created;
 * ''modified'' (generated automatically) - time stamp of the moment the entity was last modified;
 
-All users should be able to add ''Comments'' about the ''Products''. The comments about each ''Product'' should be visible in the ''Product's'' view, after being approved by an ''Administrator''. The ''Administrators'' should be able to approve and delete the ''Comments'' of all users. 
+The ''Customers'' should be able to add ''Comments'' about the ''Products''. The ''Comments'' about each ''Product'' should be visible in the ''Product's'' view, after being approved by an ''Administrator''. The ''Administrators'' should be able to approve and delete the ''Comments'' of all users. 
 Each ''Reader'' should be able to ''manage'' (''edit'' / ''delete'') her/his own ''Comments''.
 
 
