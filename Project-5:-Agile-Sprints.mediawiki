@@ -47,7 +47,6 @@ Each '''Sprint''' has the following structure:
 * ''startDate'' - start date for the sprint;
 * ''endDate'' - end date for the sprint;
 * ''duration'' - integer, number of working days;
-* ''description'' (optional) - string 10 - 2500 characters long, supporting '''[https://www.markdownguide.org/basic-syntax/ Markdown syntax]''';
 * ''owner'' - the ''ProductOwner'' responsible for the ''Sprint'';
 * ''developers'' - developers participating in the ''Sprint'';
 * ''tasks'' - list of ''Tasks'' assigned to the current ''Sprint'';
