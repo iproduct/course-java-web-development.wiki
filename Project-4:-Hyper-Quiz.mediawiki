@@ -8,7 +8,7 @@ All '''Users''' should have following common attributes:
 * ''email'' - should be valid email address, unique within the system, cannot be changed;
 * ''password'' - string 8 to 15 characters long, at least one digit, one capital letter, and one sign different than letter or digit, NOT sent back to the ''User'' clients for security reasons;
 * ''gender'' - ''MALE'' / ''FEMALE'' enumeration;
-* ''role'' - ''PLAYER'' or ''ADMIN'' enumeration, ''READER'' by default, editable only by ''Administrators'';
+* ''role'' - ''PLAYER'' or ''ADMIN'' enumeration, ''PLAYER'' by default, editable only by ''Administrators'';
 * ''picture'' of the user (optional)- valid URL, if missing should ne substituted with an avatar according to the gender;
 * ''description'' (optional) - string 20 - 250 characters long;
 * ''metadata'' (optional) - string up to 512 characters long, visible and editable only by ''Administrators'';
