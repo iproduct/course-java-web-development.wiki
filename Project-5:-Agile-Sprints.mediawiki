@@ -15,7 +15,7 @@ All '''Users''' should have following common attributes:
 * ''created'' (generated automatically) - time stamp of the moment the ''User'' account was created;
 * ''modified'' (generated automatically) - time stamp of the moment the ''User'' account was last modified;
 
-Additionally, the '''Developers''' should have following attributes:
+The '''Administrators''' do not have additional fields. The '''Developers''' should have in addition to the User's attributes, the following fields::
 * ''qualifications'' - free text description, string 20 - 1000 characters long, supporting '''[https://www.markdownguide.org/basic-syntax/ Markdown syntax]''';
 * ''assignedTasks'' - list of all tasks currently assigned;
 * ''completedTaskResults'' - list of ''TaskResults'' for the tasks already completed by the ''Developer'';
@@ -24,8 +24,6 @@ The '''ProductOwner''' should have in addition to the User's attributes, the fol
 * ''domainExpertise'' - free text description, string 20 - 1000 characters long, supporting '''[https://www.markdownguide.org/basic-syntax/ Markdown syntax]''';
 * ''projects'' - list of currently assigned projects the ''ProductOwner'' is responsible for;
 * ''completedProjectResults'' - list of ''ProjectResults'' for the projects already completed by the ''ProductOwner'';
-
-The '''Administrators''' do not have additional fields;
 
 
 The ''Developers'' and ''ProductOwners'' should be able to manage their own personal data and change their passwords. The ''Administrators'' should be able to manage all ''User's'' data, except their passwords. The IDs of all entities should be generated automatically and should NOT be changeable.
