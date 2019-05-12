@@ -34,7 +34,7 @@ The '''Administrators''' should have in addition to the User's attributes, the f
 
 The ''Developers'' and ''ProjectManagers'' should be able to manage their own personal data and change their passwords. The ''Administrators'' should be able to manage all ''User's'' data, except their passwords. The IDs of all entities should be generated automatically and should NOT be changeable.
 
-The ''Administrators'' should be able to add new ''Projects'', as well as to complete them by reporting a ''ProjectResult''. The ''ProjectManagers'' should be able to add new ''Sprints'' and ''Tasks'' to existing ''Projects'', as well as to validate/report ''TaskResults'' and ''SprintResults'' for different ''Tasks'' and ''Sprints'' completed by ''Developers''.
+The ''Administrators'' should be able to add new ''Projects'', as well as to complete them by reporting a ''ProjectResult''. The ''ProjectManagers'' and ''Developers'' should be able to add new ''Sprints'' and ''Tasks'' to existing ''Projects'', as well as to validate/report ''TaskResults'' and ''SprintResults'' for different ''Tasks'' and ''Sprints'' completed by ''Developers''.
 
 Each '''Project''' has the following structure:
 * ''id'' (generated automatically) - long number;
@@ -44,7 +44,7 @@ Each '''Project''' has the following structure:
 * ''developers'' - developers implementing the ''Project'';
 * ''currentSprint'' - the ''Sprint'' entity representing the currently active ''Sprint'';
 * ''previousSprintResults'' - the completion results for previous ''Sprints'' in the ''Project'', including ''TaskResults'';
-* ''tasksPlanned" - list of ''Task'' entities planned, but not yet completed;
+* ''tasksPlanned'' - list of ''Task'' entities planned, but not yet completed;
 * ''tags'' - string including comma separated tags, allowing to find the ''Publication'' by quick search;
 * ''created'' (generated automatically) - time stamp of the moment the entity was created;
 * ''modified'' (generated automatically) - time stamp of the moment the entity was last modified;
@@ -55,21 +55,19 @@ Each '''Sprint''' has the following structure:
 * ''endDate'' - end date for the sprint;
 * ''duration'' - integer, number of working days;
 * ''description'' (optional) - string 10 - 2500 characters long, supporting '''[https://www.markdownguide.org/basic-syntax/ Markdown syntax]''';
-* ''manager'' - the ''ProjectManager'' responsible for the sprint;
+* ''manager'' - the ''ProjectManager'' responsible for the ''Sprint'';
 * ''developers'' - developers participating in the ''Sprint'';
-* ''tasks'' - the ''Sprint'' entity representing the currently active ''Sprint'';
-* ''previousSprintResults'' - the completion results for previous ''Sprints'' in the ''Project'';
-* ''tags'' - string including comma separated tags, allowing to find the ''Publication'' by quick search;
+* ''tasks'' - list of ''Tasks'' assigned to the current ''Sprint'';
+* ''completedTaskResults'' - list of ''TaskResults'' for the ''Tasks'' already completed in the ''Sprint'';
 * ''created'' (generated automatically) - time stamp of the moment the entity was created;
 * ''modified'' (generated automatically) - time stamp of the moment the entity was last modified;
 
-Each '''Recipe''' has the following structure:
+Each '''Task''' has the following structure:
 * ''id'' (generated automatically) - long number;
-* ''category'' - the ''Category'' the ''Recipe'' belongs to;
+* ''kind'' - enumeration: ''RESEARCH'', ''DESIGN'', ''PROTOTYPING'', ''IMPLEMENTATION'', ''QA'', ''OPERATIONS'', ''BUG_FIXING'', ''DOCUMENTATION'', ''OTHER'';
 * ''title'' - string 2 to 120 characters long;
-* ''author'' - the ''User'' sharing the ''Recipe'';
-* ''shortDescription'' - string 2 to 250 characters long;
-* ''cookingTime'' - integer number in minutes;
+* ''addedBy'' - the ''User'' that has added the ''Task'';
+* ''estimatedEffort'' - integer number in effort units (the same units in which the team velocity is estimated - [http://wiki.c2.com/?IdealProgrammingTime]) ;
 * ''usedProducts'' - string 20 - 500 characters long, supporting '''[https://www.markdownguide.org/basic-syntax/ Markdown syntax]''';
 * ''picture'' - of the cooked meal, valid URL to the picture;
 * ''description'' (optional) - string 150 - 2500 characters long, supporting '''[https://www.markdownguide.org/basic-syntax/ Markdown syntax]''';
