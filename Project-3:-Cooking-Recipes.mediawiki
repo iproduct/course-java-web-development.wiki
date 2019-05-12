@@ -14,13 +14,13 @@ All '''Users''' should have following common attributes:
 * ''picture'' of the user (optional)- valid URL, if missing should ne substituted with an avatar according to the gender;
 * ''metadata'' (optional) - string up to 512 characters long;
 * ''status'' - validity status of the user account (''ACTIVE'', ''CHANGE_PASSWORD'' - should change password on login, ''SUSPENDED'', or ''DEACTIVATED'');
+* ''comments'' - list of ''Users'' comments;
 * ''created'' (generated automatically) - time stamp of the moment the user account was created;
 * ''modified'' (generated automatically) - time stamp of the moment the user account was last modified;
 
 Additionally, the '''HomeCooks''' should have following attributes:
 * ''favouriteRecipes'' - list of all ''Recipes'' the ''HomeCook'' has already read and/or commented;
 * ''favouriteCooks'' - list of all friends (''Users''), the user wants to share his ''Comments'' with;
-* ''comments'' - list of all ''Recipes'' the ''HomeCook'' has already read and/or commented;
 
 
 The '''Administrators''' should have in addition to the User's attributes, the following fields:
