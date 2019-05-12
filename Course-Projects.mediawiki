@@ -67,7 +67,7 @@ Each '''Section''' should have the following attributes:
 * ''url'' (optional) - the URL of the section, could be relative to the ''Publication'' URL;
 * ''startPage'' (optional) - the start page of the section in case of printed resource;
 * ''endPage'' (optional) - the end page of the section in case of printed resource;
-* ''subSections'' (optional) - the IDs of ''Section'' entities, that are sub-sections of the current section; ''' !!! Implement it only if you have enough time, otherwise skip it'''
+* ''subSections'' (optional) - the IDs of ''Section'' entities, that are sub-sections of the current section; ''' !!! ADVANCED: Implement it only if you have enough time'''
 * ''comments'' (optional) - the IDs of the comments about the current ''Section'';
 * ''created'' (generated automatically) - time stamp of the moment the entity was created;
 * ''modified'' (generated automatically) - time stamp of the moment the entity was last modified;
