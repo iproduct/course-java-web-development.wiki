@@ -17,26 +17,22 @@ All '''Users''' should have following common attributes:
 * ''created'' (generated automatically) - time stamp of the moment the user account was created;
 * ''modified'' (generated automatically) - time stamp of the moment the user account was last modified;
 
-Additionally, the '''Readers''' should have following attributes:
-* ''publicationsRead'' - list of all ''Publications'' the ''Reader'' has already read and/or commented;
-* ''friends'' - list of all friends (''Users''), the user wants to share his ''Comments'' with;
+Additionally, the '''Customers''' should have following attributes:
+* ''orders'' - list of all ''Orders'' the ''Customer'' has already purchased;
+* ''comments'' - list of all ''Comments'' the ''Customer'' has shared;
 
 The '''Administrators''' should have in addition to the User's attributes, the following fields:
-* ''publicationsAdded'' - list of all ''Publications'' the administrator has added to the library;
+* ''productsAdded'' - list of all ''Products'' the ''Administrator'' has added to the shop;
 
 
-The ''Readers'' should be able to manage their own personal data and change their passwords. The ''Administrators'' should be able to manage all user's data, except their passwords. The IDs of all entities should be generated automatically and should NOT be changeable;
+The ''Customers'' should be able to manage their own personal data and change their passwords. The ''Administrators'' should be able to manage all user's data, except their passwords. The IDs of all entities should be generated automatically and should NOT be changeable;
 
-The Administrators should be able to add new ''Authors'' and ''Publications'' together with their ''Sections''. The '''Publications''' have the following structure:
+The ''Administrators'' should be able to add new ''Products'' and fulfill or cancel ''Orders'' (by changing the ''Order'' status to  ''COMPLETED'' or ''CANCELED''). The '''Orders''' have the following structure:
 * ''id'' (generated automatically) - long number;
-* ''title'' - string 2 to 120 characters long;
-* ''authors'' - list of all ''Authors'' of the ''Publication'';
-* ''description'' (optional) - string 20 - 2500 characters long, supporting '''[https://www.markdownguide.org/basic-syntax/ Markdown syntax]''';
-* ''tags'' - string including comma separated tags, allowing to find the ''Publication'' by quick search;
-* ''type'' - enumeration including ''BOOK'', ''PAPER'', and ''WEB_RESOURCE'';
-* ''url'' (optional) - the url of the publication on WWW, should be a valid URL;
-* ''sections'' (optional) - the list of ''Sections'' of the ''Publication'', described further;
-* ''comments'' (optional) - the list of ''Comments'' about the ''Publication'' in general;
+* ''customer'' - the ''Customer'' that has placed the ''Order'';
+* ''closingDate'' - date of ''Order'' closing (completion or cancellation);
+* ''positions'' - list of all ''Positions'' included in the ''Order'', read further for details;
+* ''description'' (optional) - string 10 - 500 characters long allowing the ''Customer'' to add further details about the ''Order'';
 * ''created'' (generated automatically) - time stamp of the moment the entity was created;
 * ''modified'' (generated automatically) - time stamp of the moment the entity was last modified;
 
