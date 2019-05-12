@@ -22,7 +22,7 @@ All '''Users''' should have following common attributes:
 
 Additionally, the '''HomeCooks''' should have following attributes:
 * ''favoriteRecipes'' - list of favorite ''Recipes'' chosen by the ''User'';
-* ''favoriteCooks'' - list of favorite ''HomeCooks'' chosen by the current ''User'';
+* ''favoriteCooks'' - list of favorite ''HomeCooks'' (''Users'') chosen by the current ''User'';
 
 
 The '''Administrators''' should have in addition to the User's attributes, the following fields:
