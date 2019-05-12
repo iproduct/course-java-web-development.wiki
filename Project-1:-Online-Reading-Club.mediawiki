@@ -56,7 +56,7 @@ Each '''Section''' should have the following attributes:
 * ''created'' (generated automatically) - time stamp of the moment the entity was created;
 * ''modified'' (generated automatically) - time stamp of the moment the entity was last modified;
 
-All users should be able to add ''Comments'' about the ''Publications'' in general and/or their ''Sections'' (or ''sub-sections'') in particular. 
+All users should be able to add ''Comments'' about the ''Publications'' in general and/or their ''Sections'' in particular. 
 Each ''Reader'' should be able to ''manage'' (''edit'' / ''delete'') her/his own ''Comments''. The ''Comments'' of ''Reader's friends'' should be visible together with own ''Comments'' while reading the ''Publication''/''Section''.
 The ''Administrator'' should be able to view and ''manage'' (''edit'' / ''delete'') ''Comments'' of all ''Users''.
 
