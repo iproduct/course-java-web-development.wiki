@@ -9,7 +9,7 @@ All '''Users''' should have following common attributes:
 * ''username'' - string 2 to 15 characters long - word characters only, unique within the system, cannot be changed;
 * ''password'' - string 8 to 15 characters long, at least one digit, one capital letter, and one sign different than letter or digit, NOT sent back to the ''User'' clients for security reasons;
 * ''gender'' - ''MALE'' / ''FEMALE'' enumeration;
-* ''role'' - ''CUSTOMER'' or ''ADMIN'' enumeration;
+* ''role'' - ''CUSTOMER'' or ''ADMIN'' enumeration, ''CUSTOMER'' by default, editable only by ''Administrators'';
 * ''picture'' of the user (optional)- valid URL, if missing should ne substituted with an avatar according to the gender;
 * ''status'' - validity status of the user account (''ACTIVE'', ''CHANGE_PASSWORD'' - should change password on login, ''SUSPENDED'', or ''DEACTIVATED''), accessible and editable only by ''Administrators'';
 * ''metadata'' (optional) - string up to 512 characters long, accessible and editable only by ''Administrators'';
