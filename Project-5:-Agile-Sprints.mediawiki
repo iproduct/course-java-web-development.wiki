@@ -16,12 +16,10 @@ All '''Users''' should have following common attributes:
 * ''modified'' (generated automatically) - time stamp of the moment the ''User'' account was last modified;
 
 The '''Administrators''' do not have additional fields. The '''Developers''' should have in addition to the User's attributes, the following fields::
-* ''qualifications'' - free text description, string 20 - 1000 characters long, supporting '''[https://www.markdownguide.org/basic-syntax/ Markdown syntax]''';
 * ''assignedTasks'' - list of all tasks currently assigned;
 * ''completedTaskResults'' - list of ''TaskResults'' for the tasks already completed by the ''Developer'';
 
 The '''ProductOwner''' should have in addition to the User's attributes, the following fields:
-* ''domainExpertise'' - free text description, string 20 - 1000 characters long, supporting '''[https://www.markdownguide.org/basic-syntax/ Markdown syntax]''';
 * ''projects'' - list of currently assigned projects the ''ProductOwner'' is responsible for;
 * ''completedProjectResults'' - list of ''ProjectResults'' for the projects already completed by the ''ProductOwner'';
 
