@@ -22,11 +22,11 @@ All '''Users''' should have following common attributes:
 * ''modified'' (generated automatically) - time stamp of the moment the user account was last modified;
 
 Additionally, the '''Readers''' should have following attributes:
-* ''booksRead'' - list of all books the reader has already read and/or commented;
+* ''publicationsRead'' - list of all ''Publications'' the ''Reader'' has already read and/or commented;
 * ''friends'' - list of all friends (''Users''), the user wants to share his ''Comments'' with;
 
 The '''Administrators''' should have in addition to the User's attributes, the following fields:
-* ''booksAdded'' - list of all ''Publications'' the administrator has added to the library;
+* ''publicationsAdded'' - list of all ''Publications'' the administrator has added to the library;
 
 
 The ''Readers'' should be able to manage their own personal data and change their passwords. The ''Administrators'' should be able to manage all user's data, except their passwords. The IDs of all entities should be generated automatically and should NOT be changeable;
