@@ -7,7 +7,7 @@ All '''Users''' should have following common attributes:
 * ''name'' - string 2 to 50 characters long;
 * ''email'' - should be valid email address, unique within the system, cannot be changed;
 * ''username'' - string 2 to 15 characters long - word characters only, unique within the system, cannot be changed;
-* ''password'' - string 8 to 15 characters long, at least one digit, one capital letter, and one sign different than letter or digit;
+* ''password'' - string 8 to 15 characters long, at least one digit, one capital letter, and one sign different than letter or digit, NOT sent back to the ''User'' clients for security reasons;
 * ''gender'' - ''MALE'' / ''FEMALE'' enumeration;
 * ''role'' - ''CUSTOMER'' or ''ADMIN'' enumeration;
 * ''picture'' of the user (optional)- valid URL, if missing should ne substituted with an avatar according to the gender;
