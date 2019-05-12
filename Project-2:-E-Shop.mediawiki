@@ -72,6 +72,7 @@ Each '''Comment''' should have the following attributes:
 * ''product'' - the ''Product'' the comment is about;
 * ''text'' - string 5 - 1500 characters long, supporting '''[https://www.markdownguide.org/basic-syntax/ Markdown syntax]''';
 * ''url'' (optional) - the URL of a web resource ''Comment'' author wants to refer, should be valid URL;
+* ''approvementStatus'' - enumeration of ''SUGGESTED'', ''APPROVED'', ''DISAPPROVED'';
 * ''created'' (generated automatically) - time stamp of the moment the entity was created;
 * ''modified'' (generated automatically) - time stamp of the moment the entity was last modified;
 
