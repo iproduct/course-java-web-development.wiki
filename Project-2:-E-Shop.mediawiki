@@ -78,3 +78,6 @@ Each '''Comment''' should have the following attributes:
 
 In addition to the above described functionality, the web application should allow to ''manage (add, browse, view, edit, and delete)'' different types of ''Users'', ''Orders'', ''Positions'', ''Products'', and ''Comments'', according to the privileges (role) of the logged-in ''User'', as described above. All input data should be validated according to the above specified requirements. For further questions and clarification - please ask the instructor.
 
+
+----
+Copyright © 2003-2019 IPT - Intellectual Products & Technologies. All rights reserved.
