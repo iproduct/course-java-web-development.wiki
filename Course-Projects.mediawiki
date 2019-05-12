@@ -13,11 +13,11 @@ All '''Users''' should have following common attributes:
 * ''email'' - should be valid email address;
 * ''username'' - string 2 to 15 characters long - word characters only;
 * ''password'' - string 8 to 15 characters long, at least one digit, one capital letter, and one sign different than letter or digit;
-* ''gender'' - ''MALE''/''FEMALE'' enumeration;
+* ''gender'' - ''MALE'' / ''FEMALE'' enumeration;
 * ''user role'' - ''READER'' or ''ADMIN'' enumeration;
 * ''picture'' of the user (optional)- valid URL, if missing should ne substituted with an avatar according to the gender;
 * ''metadata'' (optional) - string up to 512 characters long;
-* ''status'' - validity status of the user account (''FIRST_LOGIN'' - should change password, ''ACTIVE'', ''SUSPENDED'' or ''DEACTIVATED'');
+* ''status'' - validity status of the user account (''FIRST_LOGIN'' - should change password, ''ACTIVE'', ''SUSPENDED'', or ''DEACTIVATED'');
 * ''created'' (generated automatically) - time stamp of the moment the user account was created;
 * ''modified'' (generated automatically) - time stamp of the moment the user account was last modified;
 
@@ -25,10 +25,11 @@ Additionally, the '''Readers''' should have following attributes:
 * booksRead - a list of IDs of all books the reader has already read and commented;
 * friends - a list of user IDs of all friends, the user want to share his comments with;
 
-The Administrators should have in addition to the User's attributes, the following fields:
+The '''Administrators''' should have in addition to the User's attributes, the following fields:
 * booksAdded - a list of IDs of all books the administrator has added to the library;
 
-The readers should be able to manage their own personal data and change their passwords. The Administrators should be able to manage all user data, except their passwords
+
+The ''Readers'' should be able to manage their own personal data and change their passwords. The ''Administrators'' should be able to manage all user's data, except their passwords. The IDs of all entities should be generated automatically and should NOT be changeable;
 
 
 
