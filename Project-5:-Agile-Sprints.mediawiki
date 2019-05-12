@@ -9,11 +9,9 @@ All '''Users''' should have following common attributes:
 * ''email'' - should be valid email address, unique within the system, cannot be changed;
 * ''username'' - string 2 to 15 characters long - word characters only, unique within the system, cannot be changed;
 * ''password'' - string 8 to 15 characters long, at least one digit, one capital letter, and one sign different than letter or digit, NOT sent back to the ''User'' clients for security reasons;
-* ''gender'' - ''MALE'' / ''FEMALE'' enumeration;
 * ''roles'' - ''DEVELOPER'', ''PRODUCT_OWNER'' or ''ADMIN'' ''Enumerated Set'' (more than one role can be assigned to the ''User''), created and editable only by ''Administrators'';
 * ''contacts'' - string 20 - 250 characters long, supporting '''[https://www.markdownguide.org/basic-syntax/ Markdown syntax]''';
-* ''metadata'' (optional) - string up to 512 characters long, visible and editable only by ''Administrators'';
-* ''status'' - validity status of the user account (''ACTIVE'', ''CHANGE_PASSWORD'' - default, users should change password on login, ''SUSPENDED'', or ''DEACTIVATED''), visible and editable only by ''Administrators'';
+* ''status'' - validity status of the user account (''ACTIVE'', ''CHANGE_PASSWORD'' - default, users should change password on first login, ''SUSPENDED'', or ''DEACTIVATED''), visible and editable only by ''Administrators'';
 * ''created'' (generated automatically) - time stamp of the moment the ''User'' account was created;
 * ''modified'' (generated automatically) - time stamp of the moment the ''User'' account was last modified;
 
@@ -27,8 +25,7 @@ The '''ProductOwner''' should have in addition to the User's attributes, the fol
 * ''projects'' - list of currently assigned projects the ''ProductOwner'' is responsible for;
 * ''completedProjectResults'' - list of ''ProjectResults'' for the projects already completed by the ''ProductOwner'';
 
-The '''Administrators''' should have in addition to the User's attributes, the following fields:
-* ''projectsManaged'' - list of ''Projects'' the ''Administrator'' manages administratively;
+The '''Administrators''' do not have additional fields;
 
 
 The ''Developers'' and ''ProductOwners'' should be able to manage their own personal data and change their passwords. The ''Administrators'' should be able to manage all ''User's'' data, except their passwords. The IDs of all entities should be generated automatically and should NOT be changeable.
