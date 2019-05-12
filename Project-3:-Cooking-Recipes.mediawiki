@@ -10,7 +10,7 @@ All '''Users''' should have following common attributes:
 * ''username'' - string 2 to 15 characters long - word characters only, unique within the system, cannot be changed;
 * ''password'' - string 8 to 15 characters long, at least one digit, one capital letter, and one sign different than letter or digit, NOT sent back to the ''User'' clients for security reasons;
 * ''gender'' - ''MALE'' / ''FEMALE'' enumeration;
-* ''role'' - ''READER'' or ''ADMIN'' enumeration, ''READER'' by default, editable only by ''Administrators'';
+* ''role'' - ''HOME_COOK'' or ''ADMIN'' enumeration, ''HOME_COOK'' by default, editable only by ''Administrators'';
 * ''picture'' of the user (optional)- valid URL, if missing should ne substituted with an avatar according to the gender;
 * ''description'' (optional) - string 20 - 2500 characters long, supporting '''[https://www.markdownguide.org/basic-syntax/ Markdown syntax]''', allowing the ''Users'' to introduce themselves;
 * ''metadata'' (optional) - string up to 512 characters long, visible and editable only by ''Administrators'';
