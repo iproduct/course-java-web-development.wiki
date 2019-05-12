@@ -31,27 +31,14 @@ The '''Administrators''' should have in addition to the User's attributes, the f
 
 The ''Readers'' should be able to manage their own personal data and change their passwords. The ''Administrators'' should be able to manage all user's data, except their passwords. The IDs of all entities should be generated automatically and should NOT be changeable;
 
-The Administrators should be able to add new ''Publications''. The '''Publications''' have the following structure:
+The Administrators should be able to add new ''Authors'' and ''Publications'' together with their ''Sections''. The '''Publications''' have the following structure:
 * ''id'' (generated automatically) - long number;
 * ''title'' - string 2 to 120 characters long;
 * ''authors'' - list of all ''Authors'' of the ''Publication'';
 * ''description'' (optional) - string 20 - 2500 characters long, supporting '''[https://www.markdownguide.org/basic-syntax/ Markdown syntax]''';
-* ''tags'' - string including comma separated tags, allowing to find the books by quick search;
+* ''tags'' - string including comma separated tags, allowing to find the ''Publication'' by quick search;
 * ''type'' - enumeration including ''BOOK'', ''PAPER'', and ''WEB_RESOURCE'';
 * ''url'' (optional) - the url of the publication on WWW, should be a valid URL;
-* ''sections'' (optional) - the IDs of ''Section'' entities, described further;
-* ''comments'' (optional) - the IDs of all ''Comments'' about the ''Publication'' in general;
-* ''created'' (generated automatically) - time stamp of the moment the entity was created;
-* ''modified'' (generated automatically) - time stamp of the moment the entity was last modified;
-
-The Administrators should be able to add new ''Authors'' and ''Publications'' together with their ''Sections''. The '''Publications''' have the following structure:
-* ''id'' (generated automatically) - long number;
-* ''title'' - string 2 to 120 characters long;
-* ''authors'' - list of IDs of all ''Authors'';
-* ''description'' (optional) - string 20 - 2500 characters long, supporting '''[https://www.markdownguide.org/basic-syntax/ Markdown syntax]''';
-* ''tags'' - string including comma separated tags, allowing to find the ''Publication'' by quick search;
-* ''type'' - enumeration including ''BOOK'', ''PAPER'', or ''WEB_RESOURCE'';
-* ''url'' (optional) - the URL of the publication on WWW, should be a valid URL;
 * ''sections'' (optional) - the ''Sections'' of the ''Publication'', described further;
 * ''comments'' (optional) - the ''Comments'' about the ''Publication'' in general;
 * ''created'' (generated automatically) - time stamp of the moment the entity was created;
