@@ -1,6 +1,6 @@
 == Project 5: Agile Sprints ==
 
-The main goal of the project is to implement a ''web application'' allowing the ''Users'' (''Developers'', ''Project Managers'', and ''Administrators'') to define and manage new ''Projects'', ''Sprints'' and ''Tasks'', as well as to report their progress.
+The main goal of the project is to implement a ''web application'' allowing the ''Users'' (''Developers'', ''Product Owners'', and ''Administrators'') to define and manage new ''Projects'', ''Sprints'' and ''Tasks'', as well as to report their progress.
 
 All '''Users''' should have following common attributes:
 * ''id'' (generated automatically) - long number;
@@ -10,7 +10,7 @@ All '''Users''' should have following common attributes:
 * ''username'' - string 2 to 15 characters long - word characters only, unique within the system, cannot be changed;
 * ''password'' - string 8 to 15 characters long, at least one digit, one capital letter, and one sign different than letter or digit, NOT sent back to the ''User'' clients for security reasons;
 * ''gender'' - ''MALE'' / ''FEMALE'' enumeration;
-* ''roles'' - ''DEVELOPER'', ''PROJECT_MANAGER'' or ''ADMIN'' ''Enumerated Set'' (more than one role can be assigned to the ''User''), created and editable only by ''Administrators'';
+* ''roles'' - ''DEVELOPER'', ''PRODUCT_OWNER'' or ''ADMIN'' ''Enumerated Set'' (more than one role can be assigned to the ''User''), created and editable only by ''Administrators'';
 * ''picture'' of the user (optional)- valid URL, if missing should ne substituted with an avatar according to the gender;
 * ''contacts'' - string 20 - 250 characters long, supporting '''[https://www.markdownguide.org/basic-syntax/ Markdown syntax]''';
 * ''metadata'' (optional) - string up to 512 characters long, visible and editable only by ''Administrators'';
@@ -23,28 +23,29 @@ Additionally, the '''Developers''' should have following attributes:
 * ''assignedTasks'' - list of all tasks currently assigned;
 * ''completedTaskResults'' - list of ''TaskResults'' for the tasks already completed by the ''Developer'';
 
-The '''ProjectManagers''' should have in addition to the User's attributes, the following fields:
-* ''experience'' - free text description, string 20 - 1000 characters long, supporting '''[https://www.markdownguide.org/basic-syntax/ Markdown syntax]''';
-* ''projects'' - list of currently assigned projects the ''ProjectManager'' is responsible for;
-* ''completedProjectResults'' - list of ''ProjectResults'' for the projects already completed by the ''ProjectManager'';
+The '''ProductOwner''' should have in addition to the User's attributes, the following fields:
+* ''domainExpertise'' - free text description, string 20 - 1000 characters long, supporting '''[https://www.markdownguide.org/basic-syntax/ Markdown syntax]''';
+* ''projects'' - list of currently assigned projects the ''ProductOwner'' is responsible for;
+* ''completedProjectResults'' - list of ''ProjectResults'' for the projects already completed by the ''ProductOwner'';
 
 The '''Administrators''' should have in addition to the User's attributes, the following fields:
 * ''projectsManaged'' - list of ''Projects'' the ''Administrator'' manages administratively;
 
 
-The ''Developers'' and ''ProjectManagers'' should be able to manage their own personal data and change their passwords. The ''Administrators'' should be able to manage all ''User's'' data, except their passwords. The IDs of all entities should be generated automatically and should NOT be changeable.
+The ''Developers'' and ''ProductOwners'' should be able to manage their own personal data and change their passwords. The ''Administrators'' should be able to manage all ''User's'' data, except their passwords. The IDs of all entities should be generated automatically and should NOT be changeable.
 
-The ''Administrators'' should be able to add new ''Projects'', as well as to complete them by reporting a ''ProjectResult''. The ''ProjectManagers'' and ''Developers'' should be able to add new ''Sprints'' and ''Tasks'' to existing ''Projects'', as well as to validate/report ''TaskResults'' and ''SprintResults'' for different ''Tasks'' and ''Sprints'' completed by ''Developers''.
+The ''Administrators'' should be able to add new ''Projects'', as well as to complete them after the ''ProjectResult'' has been reported by ''ProductOwner''. The ''ProductOwners'' and ''Developers'' should be able to add new ''Sprints'' and ''Tasks'' to existing ''Projects'', as well as to verify/report completion of ''TaskResults'' and ''SprintResults'' for different ''Tasks'' and ''Sprints'' completed by ''Developers''.
 
 Each '''Project''' has the following structure:
 * ''id'' (generated automatically) - long number;
 * ''title'' - string 2 to 120 characters long;
+* ''startDate'' - the start date of the ''Project'';
 * ''description'' (optional) - string 10 - 2500 characters long, supporting '''[https://www.markdownguide.org/basic-syntax/ Markdown syntax]''';
-* ''manager'' - the ''ProjectManager'' responsible for the project;
+* ''owner'' - the ''ProductOwner'' responsible for the project;
 * ''developers'' - developers implementing the ''Project'';
 * ''currentSprint'' - the ''Sprint'' entity representing the currently active ''Sprint'';
 * ''previousSprintResults'' - the completion results for previous ''Sprints'' in the ''Project'', including ''TaskResults'';
-* ''tasksPlanned'' - list of ''Task'' entities planned, but not yet completed;
+* ''tasksBacklog'' - list of ''Tasks'' planned for the project, new ''Tasks'' can be added/removed dynamically during the project;
 * ''tags'' - string including comma separated tags, allowing to find the ''Publication'' by quick search;
 * ''created'' (generated automatically) - time stamp of the moment the entity was created;
 * ''modified'' (generated automatically) - time stamp of the moment the entity was last modified;
@@ -55,7 +56,7 @@ Each '''Sprint''' has the following structure:
 * ''endDate'' - end date for the sprint;
 * ''duration'' - integer, number of working days;
 * ''description'' (optional) - string 10 - 2500 characters long, supporting '''[https://www.markdownguide.org/basic-syntax/ Markdown syntax]''';
-* ''manager'' - the ''ProjectManager'' responsible for the ''Sprint'';
+* ''owner'' - the ''ProductOwner'' responsible for the ''Sprint'';
 * ''developers'' - developers participating in the ''Sprint'';
 * ''tasks'' - list of ''Tasks'' assigned to the current ''Sprint'';
 * ''completedTaskResults'' - list of ''TaskResults'' for the ''Tasks'' already completed in the ''Sprint'';
@@ -68,19 +69,44 @@ Each '''Task''' has the following structure:
 * ''title'' - string 2 to 120 characters long;
 * ''addedBy'' - the ''User'' that has added the ''Task'';
 * ''estimatedEffort'' - integer number in effort units (the same units in which the team velocity is estimated - [http://wiki.c2.com/?IdealProgrammingTime]) ;
+* ''status'' - enumeration ''PLANNED'', ''ACTIVE'', ''COMPLETED'';
+* ''sprint'' (optional) - the ''Sprint'' the ''Task'' belongs, if already assigned (''ACTIVE'' or ''COMPLETED'');
+* ''developersAssigned'' - list of ''Developers'' assigned to the ''Task'';
 * ''usedProducts'' - string 20 - 500 characters long, supporting '''[https://www.markdownguide.org/basic-syntax/ Markdown syntax]''';
-* ''picture'' - of the cooked meal, valid URL to the picture;
 * ''description'' (optional) - string 150 - 2500 characters long, supporting '''[https://www.markdownguide.org/basic-syntax/ Markdown syntax]''';
-* ''tags'' - string including comma separated tags, allowing to find the ''Recipes'' by quick search;
-* ''comments'' (optional) - the list of ''Comments'' about the ''Recipe'';
+* ''tags'' - string including comma separated tags, allowing to find the ''Task'' by quick search;
 * ''created'' (generated automatically) - time stamp of the moment the entity was created;
 * ''modified'' (generated automatically) - time stamp of the moment the entity was last modified;
 
-The ''Recipes'' should be able to find by browsing ''Categories'' and by ''Search'' using ''Recipe's'' ''title, products, short description'', and ''tags''. In addition to this the ''Recipes'' should be able to filter by ''cooking time''.
+Each '''ProjectResult''' has the following structure:
+* ''id'' (generated automatically) - long number;
+* ''project'' - the ''Project'' this result is reported for;
+* ''endDate'' - end date for the project;
+* ''duration'' - integer, number of working days for the project;
+* ''resultsDescription'' (optional) - string 10 - 2500 characters long, supporting '''[https://www.markdownguide.org/basic-syntax/ Markdown syntax]''';
+* ''sprintResults'' - list of ''SprintResult'' for the ''Sprints'' completed;
+* ''created'' (generated automatically) - time stamp of the moment the entity was created;
+* ''modified'' (generated automatically) - time stamp of the moment the entity was last modified;
 
-All ''Users'' should be able to add ''Recipes'' and ''Comments'' about the ''Recipes'' sharing personal experience and ideas. 
-Each ''HomeCook'' should be able to ''manage'' (''edit'' / ''delete'') her/his own ''Recipes'' and ''Comments''. All ''Comments'' should be visible from the ''Recipe'' details view.
-The ''Administrator'' should be able to view and ''manage'' (''edit'' / ''delete'') ''Comments'' and ''Recipes'' of all ''Users''.
+Each '''SprintResult''' has the following structure:
+* ''id'' (generated automatically) - long number;
+* ''sprint'' - the ''Sprint'' this result is reported for;
+* ''teamVelocity'' - integer number in effort units (sum of effort units for all tasks completed during the sprint);
+* ''resultsDescription'' (optional) - string 10 - 2500 characters long, supporting '''[https://www.markdownguide.org/basic-syntax/ Markdown syntax]''';
+* ''tasksResults'' - list of ''TaskResult'' for the ''Tasks'' completed in the ''Sprint'';
+* ''created'' (generated automatically) - time stamp of the moment the entity was created;
+* ''modified'' (generated automatically) - time stamp of the moment the entity was last modified;
+
+Each '''TaskResult''' has the following structure:
+* ''id'' (generated automatically) - long number;
+* ''task'' - the ''Task'' this result is reported for;
+* ''actualEffort'' - integer number in effort units;
+* ''verifiedBy'' - the ''ProductOwner" or ''Developer'' that has verified the ''Task'' successful completion;
+* ''resultsDescription'' (optional) - string 10 - 2500 characters long, supporting '''[https://www.markdownguide.org/basic-syntax/ Markdown syntax]''';
+* ''created'' (generated automatically) - time stamp of the moment the entity was created;
+* ''modified'' (generated automatically) - time stamp of the moment the entity was last modified;
+
+The ''Projects'' and ''Tasks'' inside a ''Project'' should be able to be found by ''browsing'' or by ''searching'' in ''title'' and ''tags'' fields.
 
 
 Each '''Comment''' should have the following attributes:
