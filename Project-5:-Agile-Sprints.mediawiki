@@ -10,31 +10,37 @@ All '''Users''' should have following common attributes:
 * ''username'' - string 2 to 15 characters long - word characters only, unique within the system, cannot be changed;
 * ''password'' - string 8 to 15 characters long, at least one digit, one capital letter, and one sign different than letter or digit, NOT sent back to the ''User'' clients for security reasons;
 * ''gender'' - ''MALE'' / ''FEMALE'' enumeration;
-* ''roles'' - ''DEVELOPER'', ''PROJECT_MANAGER'' or ''ADMIN'' ''Enumerated Set'' (more than one role can be assigned to a user), created and editable only by ''Administrators'';
+* ''roles'' - ''DEVELOPER'', ''PROJECT_MANAGER'' or ''ADMIN'' ''Enumerated Set'' (more than one role can be assigned to the ''User''), created and editable only by ''Administrators'';
 * ''picture'' of the user (optional)- valid URL, if missing should ne substituted with an avatar according to the gender;
+* ''contacts'' - string 20 - 250 characters long, supporting '''[https://www.markdownguide.org/basic-syntax/ Markdown syntax]''';
 * ''metadata'' (optional) - string up to 512 characters long, visible and editable only by ''Administrators'';
 * ''status'' - validity status of the user account (''ACTIVE'', ''CHANGE_PASSWORD'' - default, users should change password on login, ''SUSPENDED'', or ''DEACTIVATED''), visible and editable only by ''Administrators'';
-* ''recipes'' - list of all ''Recipes'' added by the current ''User'';
-* ''created'' (generated automatically) - time stamp of the moment the user account was created;
-* ''modified'' (generated automatically) - time stamp of the moment the user account was last modified;
+* ''created'' (generated automatically) - time stamp of the moment the ''User'' account was created;
+* ''modified'' (generated automatically) - time stamp of the moment the ''User'' account was last modified;
 
-Additionally, the '''HomeCooks''' should have following attributes:
-* ''favoriteRecipes'' - list of favorite ''Recipes'' chosen by the ''User'';
-* ''favoriteCooks'' - list of favorite ''HomeCooks'' (''Users'') chosen by the current ''User'';
+Additionally, the '''Developers''' should have following attributes:
+* ''qualifications'' - free text description, string 20 - 1000 characters long, supporting '''[https://www.markdownguide.org/basic-syntax/ Markdown syntax]''';
+* ''assignedTasks'' - list of all tasks currently assigned;
+* ''completedTaskResults'' - list of ''TaskResults'' for the tasks already completed by the ''Developer'';
 
+The '''ProjectManagers''' should have in addition to the User's attributes, the following fields:
+* ''experience'' - free text description, string 20 - 1000 characters long, supporting '''[https://www.markdownguide.org/basic-syntax/ Markdown syntax]''';
+* ''projects'' - list of currently assigned projects the ''ProjectManager'' is responsible for;
+* ''completedProjectResults'' - list of ''ProjectResults'' for the projects already completed by the ''ProjectManager'';
 
 The '''Administrators''' should have in addition to the User's attributes, the following fields:
-* ''categoriesModerated'' - list of all ''Categories'' the ''Administrator'' moderates ''Recipes'' for;
+* ''projectsManaged'' - list of ''Projects'' the ''Administrator'' manages administratively;
 
 
-The ''HomeCooks'' should be able to manage their own personal data and change their passwords. The ''Administrators'' should be able to manage all ''User's'' data, except their passwords. The IDs of all entities should be generated automatically and should NOT be changeable;
+The ''Developers'' and ''ProjectManagers'' should be able to manage their own personal data and change their passwords. The ''Administrators'' should be able to manage all ''User's'' data, except their passwords. The IDs of all entities should be generated automatically and should NOT be changeable;
 
-The ''Administrators'' should be able to add new ''Categories'' and ''Recipes''. The ''HomeCooks'' should be able to add new ''Recipes'' only to existing ''Categories''. 
+The ''Administrators'' should be able to add new ''Projects'', as well as to complete them by reporting a ''ProjectResult''. The ''ProjectManagers'' should be able to add new ''Sprints'' and ''Tasks'' to existing ''Projects'', as well as to validate/report ''TaskResults'' for different tasks completed by ''Developers''.
 
-Each '''Category''' has the following structure:
+Each '''Project''' has the following structure:
 * ''id'' (generated automatically) - long number;
-* ''name'' - string 2 to 120 characters long;
-* ''description'' (optional) - string 10 - 500 characters long, supporting '''[https://www.markdownguide.org/basic-syntax/ Markdown syntax]''';
+* ''title'' - string 2 to 120 characters long;
+* ''description'' (optional) - string 10 - 2500 characters long, supporting '''[https://www.markdownguide.org/basic-syntax/ Markdown syntax]''';
+* ''manager'' - the ''ProjectManager'' responsible for the project;
 * ''tags'' - string including comma separated tags, allowing to find the ''Publication'' by quick search;
 * ''created'' (generated automatically) - time stamp of the moment the entity was created;
 * ''modified'' (generated automatically) - time stamp of the moment the entity was last modified;
