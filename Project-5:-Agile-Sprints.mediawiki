@@ -10,7 +10,7 @@ All '''Users''' should have following common attributes:
 * ''username'' - string 2 to 15 characters long - word characters only, unique within the system, cannot be changed;
 * ''password'' - string 8 to 15 characters long, at least one digit, one capital letter, and one sign different than letter or digit, NOT sent back to the ''User'' clients for security reasons;
 * ''roles'' - ''DEVELOPER'', ''PRODUCT_OWNER'' or ''ADMIN'' ''Enumerated Set'' (more than one role can be assigned to the ''User''), created and editable only by ''Administrators'';
-* ''contacts'' - string 20 - 250 characters long, supporting '''[https://www.markdownguide.org/basic-syntax/ Markdown syntax]''';
+* ''contacts'' - string 20 - 250 characters long;
 * ''status'' - validity status of the user account (''ACTIVE'', ''CHANGE_PASSWORD'' - default, users should change password on first login, ''SUSPENDED'', or ''DEACTIVATED''), visible and editable only by ''Administrators'';
 * ''created'' (generated automatically) - time stamp of the moment the ''User'' account was created;
 * ''modified'' (generated automatically) - time stamp of the moment the ''User'' account was last modified;
