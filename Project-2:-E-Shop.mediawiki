@@ -32,7 +32,7 @@ The ''Administrators'' should be able to add new ''Products'' and fulfill or can
 * ''customer'' - the ''Customer'' that has placed the ''Order'';
 * ''closingDate'' - date of ''Order'' closing (completion or cancellation);
 * ''positions'' - list of all ''Positions'' included in the ''Order'', read further for details;
-* ''description'' (optional) - string 10 - 500 characters long allowing the ''Customer'' to add further details about the ''Order'';
+* ''description'' (optional) - string 10 - 500 characters long allowing the ''Customer'' to add further instructions about the ''Order'' fulfillment;
 * ''created'' (generated automatically) - time stamp of the moment the entity was created;
 * ''modified'' (generated automatically) - time stamp of the moment the entity was last modified;
 
