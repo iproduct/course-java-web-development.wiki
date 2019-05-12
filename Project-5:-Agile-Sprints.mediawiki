@@ -32,9 +32,9 @@ The '''Administrators''' should have in addition to the User's attributes, the f
 * ''projectsManaged'' - list of ''Projects'' the ''Administrator'' manages administratively;
 
 
-The ''Developers'' and ''ProjectManagers'' should be able to manage their own personal data and change their passwords. The ''Administrators'' should be able to manage all ''User's'' data, except their passwords. The IDs of all entities should be generated automatically and should NOT be changeable;
+The ''Developers'' and ''ProjectManagers'' should be able to manage their own personal data and change their passwords. The ''Administrators'' should be able to manage all ''User's'' data, except their passwords. The IDs of all entities should be generated automatically and should NOT be changeable.
 
-The ''Administrators'' should be able to add new ''Projects'', as well as to complete them by reporting a ''ProjectResult''. The ''ProjectManagers'' should be able to add new ''Sprints'' and ''Tasks'' to existing ''Projects'', as well as to validate/report ''TaskResults'' for different tasks completed by ''Developers''.
+The ''Administrators'' should be able to add new ''Projects'', as well as to complete them by reporting a ''ProjectResult''. The ''ProjectManagers'' should be able to add new ''Sprints'' and ''Tasks'' to existing ''Projects'', as well as to validate/report ''TaskResults'' and ''SprintResults'' for different ''Tasks'' and ''Sprints'' completed by ''Developers''.
 
 Each '''Project''' has the following structure:
 * ''id'' (generated automatically) - long number;
