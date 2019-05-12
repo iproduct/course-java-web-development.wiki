@@ -19,7 +19,7 @@ All '''Users''' should have following common attributes:
 
 Additionally, the '''Players''' should have following attributes:
 * ''results'' - list of all ''Results'' from ''Quizzes'' the ''Player'' has taken;
-* ''overallScore'' - integer number representing ''Player's" experience (sum of all scores form ''Quizzes'' taken), to be transformed to ''Rank'' enumeration by a formula chosen by you.
+* ''overallScore'' - integer number representing ''Player's'' experience (sum of all scores form ''Quizzes'' taken), to be transformed to ''Rank'' enumeration by a formula chosen by you.
 
 The '''Administrators''' should have in addition to the User's attributes, the following fields:
 * ''quizzesBlocked'' - list of ''Quizzes'' the ''Administrator'' has temporarily blocked for non-compliance with the site policies;
