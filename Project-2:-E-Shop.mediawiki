@@ -57,6 +57,7 @@ Each '''Product''' should have the following attributes:
 * ''isPromoted'' - boolean, ''true'' if product is currently in promotion campaign, false by default; 
 * ''promotionPercentage'' (optional) - real number with double precision, the percentage of promotion price discount;
 * ''unit'' - enumeration of ''PCS'' (pieces), ''KG'' (kilograms), ''M'' (meters), ''L'' (liters), ''PCS'' by default;
+* ''tags'' - string including comma separated tags, allowing to find the ''Products'' by quick search;
 * ''comments'' (optional) - list of ''Customer'' comments about the ''Product'';
 * ''created'' (generated automatically) - time stamp of the moment the entity was created;
 * ''modified'' (generated automatically) - time stamp of the moment the entity was last modified;
@@ -67,26 +68,12 @@ Each ''Reader'' should be able to ''manage'' (''edit'' / ''delete'') her/his own
 
 Each '''Comment''' should have the following attributes:
 * ''id'' (generated automatically) - long number;
-* ''user'' - the ''User'' ID of the comment's author;
-* ''publicationId'' - the Id of the ''Publication'' the comment is for;
-* ''sectionId'' - the Id of the ''Section'' the comment is for;
-* ''fragment'' (optional) - the relative ''#fragment'' URL inside the ''Publication''/''Section'';
-* ''page'' (optional) - the commented page in the ''Publication''/''Section'' in case of printed resource;
+* ''author'' - the comment's author (''User'');
+* ''product'' - the ''Product'' the comment is about;
 * ''text'' - string 5 - 1500 characters long, supporting '''[https://www.markdownguide.org/basic-syntax/ Markdown syntax]''';
-* ''tags'' - string including comma separated tags, allowing to find the entity by quick search;
 * ''url'' (optional) - the URL of a web resource ''Comment'' author wants to refer, should be valid URL;
 * ''created'' (generated automatically) - time stamp of the moment the entity was created;
 * ''modified'' (generated automatically) - time stamp of the moment the entity was last modified;
 
-Each '''Author''' should have the following attributes:
-* ''id'' (generated automatically) - long number;
-* ''firstName'' - string 2 to 15 characters long;
-* ''lastName'' - string 2 to 15 characters long;
-* ''picture'' of the author (optional) - valid URL, presented only in ''Author's'' view,  if missing should be skipped;
-* ''description'' (optional) - string 5 - 1500 characters long, supporting '''[https://www.markdownguide.org/basic-syntax/ Markdown syntax]''';
-* ''publications'' - list of all ''Publications'' of the current ''Author'';
-* ''created'' (generated automatically) - time stamp of the moment the user account was created;
-* ''modified'' (generated automatically) - time stamp of the moment the user account was last modified;
-
-In addition to the above described functionality, the web application should allow to ''manage (add, browse, view, edit, and delete)'' different types of ''Users'', ''Authors'', ''Publications'', ''Sections'', and ''Comments'', according to the privileges (role) of the logged-in ''User'', as described above. All input data should be validated according to the above specified requirements. For further questions and clarification - please ask the instructor.
+In addition to the above described functionality, the web application should allow to ''manage (add, browse, view, edit, and delete)'' different types of ''Users'', ''Orders'', ''Positions'', ''Products'', and ''Comments'', according to the privileges (role) of the logged-in ''User'', as described above. All input data should be validated according to the above specified requirements. For further questions and clarification - please ask the instructor.
 
