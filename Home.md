@@ -1,6 +1,6 @@
 # IPT Course Java Web Development
 
-## Course Progeram
+## Course Program
 
 1.	Java fundamentals – Stack and Heap (quick review), Literals, assignments and variables, Scope, Garbage collection, Handling exceptions, Common exceptions and errors – 4 h
 
@@ -36,6 +36,11 @@ Locale, Random, Optional, Observable, Observable interface, BigDecimal – 6 h
 16.	Relational databases – Fundamentals (ACID), relations, transactions, indexes, triggers, views, relational algebra and SQL queries – 8 h
 
 17.	Unit testing with JUnit. Object mocking. – 8 h
+
+## Presentations
+
+[Java Web Development - Presentation 1 ](https://github.com/iproduct/course-java-web-development/blob/master/docs/IPT_Java_Web_01.pdf)
+
 
 ## Open Source Learning Resources / Textbooks
 * **TIJ4**: Thinking in Java - 4th edition, Bruce Eckel - [https://archive.org/details/TIJ4CcR1]
