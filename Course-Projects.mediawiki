@@ -2,6 +2,6 @@
 
 ==Activities Description==
 
-#The project summary should be prepared using [https://github.com/iproduct/course-java-npmg/raw/master/Presentations/project_summary.docx this course project template]. More information about projects is available in [https://github.com/iproduct/course-java-npmg/blob/master/Presentations/Progjects%20and%20Requirements%20Specification.pdf this presentation].  
+#The project summary should be prepared using [https://github.com/iproduct/course-java-web-development/blob/master/docs/project_summary.docx this course project template]. More information about projects is available in [https://github.com/iproduct/course-java-web-development/blob/master/docs/Progjects%20and%20Requirements%20Specification.pdf this presentation].  
 
 #The domain to be modeled by each course project should include at least two domain objects (entities) per participant (e.g. User and Book for single person home library project).
