@@ -10,6 +10,6 @@
 
 # Implement all Controller classes with input and validation logic for each model (entity) class you have implemented.
 
-# Add Create-Read-Update-Delete (CRUD) functionality for all entities and collections of them to the Controller classes.
+# Add Create-Read-Update-Delete (CRUD) functionality for all entities and collections of them to the Controller classes. The methods should be implemented for: adding new instanves, updating the instance state, deleting instance by id, finding all instances, finding instance by id.
 
-# Add formatted reporting functionality for each collection of entites to the Controller class.
+# Add formatted reporting functionality for each collection of entites to the Controller class. Use formatted String output.
