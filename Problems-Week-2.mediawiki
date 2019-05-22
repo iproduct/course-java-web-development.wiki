@@ -14,6 +14,6 @@
 
 # Create '''''MainApplication''' class'' orchestrating the above functionality, by presenting the ''Main Menu'' and delegating to other ''Menu'', ''View'', and ''Utility'' classes implemented so far. ''MainApplication'' should have a ''main method'' to start the application.
  
-# Implement a ''simple '''Markdown parser''''' converting the text fields of Entity objects from ''Markdown'' to ''HTML'', as indicated in initial course project description. Implement only the first 10 item of ''Basic Systax'' as presented at [https://www.markdownguide.org/cheat-sheet/] (without images). Markdown syntax is simplified - only single level lists allowed. 
+# Implement a ''simple '''Markdown parser''''' converting the text fields of Entity objects from ''Markdown'' to ''HTML'', as indicated in initial course project description. Implement only the first 10 item of ''Basic Systax'' as presented at [https://www.markdownguide.org/cheat-sheet/] (without images). Markdown syntax should be simplified - only single level lists allowed. 
 
 
