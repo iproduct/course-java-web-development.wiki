@@ -4,7 +4,7 @@
 
 # Refactor / implement all '''''Controller (Service)''' classes'' in a way that they delegate all Entity CRUD operations to the Repository (DAO) classes.
 
-# Implement all console text input/output '''''Menu''' and '''View''' classes'' necessary to create, present, update and delete all types of Entities (following the MVC pattern). Use ''Command'' design pattern to implement the necessary actions 
+# Implement all console text input/output '''''Menu''' and '''View''' classes'' necessary to create, present, update and delete all types of Entities (following the MVC pattern). Use ''Command'' design pattern to implement the necessary actions. The command actions implementation should delegate the execution of business logic to the appropriate Controller methods (implemented in previous point).
 
 Refactor / implement all Controller classes with input and validation logic for each model (entity) class you have implemented.
 
