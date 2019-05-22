@@ -11,22 +11,9 @@
 # The text for different Menu items should be read from a ''text file called '''menus.txt''''' containing each menu option text on a separate line in format: ''COMMAND = Command Text''.
 
 # Implement '''''lightweight persistence''''' for all your Entity data by '''Object serialization and de-serialization''' using ''ObjectInputStream/ObjectOutputStream'' to/from a file called '''invoices.db'''. All Entities state should be read from the file in the initialization stage of your program, before presenting the Menus, as well as in response to a ''Load Data'' Command. The state of your Entities should be written to the file in response to ''Save Data'' Command as well as before exiting the program automatically.
+
+# Create '''''MainApplication''' class'' orchestrating the above functionality, by presenting the ''Main Menu'' and delegating to other ''Menu'', ''View'', and ''Utility'' classes implemented so far. ''MainApplication'' should have a ''main method'' to start the application.
  
+# Implement a ''simple '''Markdown parser''''' converting the text fields of Entity objects from ''Markdown'' to ''HTML'', as indicated in initial course project description. Implement only the first 10 item of ''Basic Systax'' as presented at [https://www.markdownguide.org/cheat-sheet/] (without images). Markdown syntax is simplified - only single level lists allowed. 
 
-Refactor / implement all Controller classes with input and validation logic for each model (entity) class you have implemented.
 
-Create the project summary document using [https://github.com/iproduct/course-java-web-development/blob/master/docs/project_summary.docx this course project template]. More information about projects is available in [https://github.com/iproduct/course-java-web-development/blob/master/docs/Progjects%20and%20Requirements%20Specification.pdf this presentation]. The domain to be modeled by each course project should include all domain objects (entities) specified in the project description Wiki page.
-
-# Create UML Design class diagram using StarUML, including all domain (Entity, Model) classes from project description, with their attributes and relationships. Export it as JPEG image.
-
-# Create UML Analysis class diagram including all domain (Entity, Model) classes, together with additional Controller and View classes you propose for the project, according to MVC pattern. Following stereotypes should be used: <<controll>> - business logic, <<entity>> - data, <<boundary>> - user interface views. The attributes in analysis class diagram can be suppressed for better readability. Export it as JPEG image.
-
-# Create new Eclipse Java project for your course project. Create all domain (Entity, Model) classes as proposed in the project description in model package. You can change and improve the model classes as necessary.
-
-# Implement all Controller classes with input and validation logic for each model (entity) class you have implemented.
-
-# Add Create-Read-Update-Delete (CRUD) functionality for all entities and collections of them to the Controller classes. The methods should be implemented for: adding new instances, updating the instance state, deleting instance by id, finding all instances of the type, finding instance by id.
-
-# Add formatted reporting functionality for each collection of entites to the Controller class. The report should return as String all entities from given type, as a table - each on separate line. Use formatted String output.
-
-# Create MainDemo class demonstrating all of the above functionality implemented.
