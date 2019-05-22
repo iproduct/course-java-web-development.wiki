@@ -6,9 +6,9 @@
 
 # Implement all console text input/output '''''Menu''' and '''View''' classes'' necessary to create, present, update and delete all types of Entities (following the MVC pattern). Use ''Command'' design pattern to implement the necessary actions. The command actions implementation should delegate the execution of business logic to the appropriate Controller methods (implemented in previous point).
 
-# The text for different menu items should be read from a ''text file called '''menus.txt''''' containing each menu option text on a separate line in format: ''COMMAD = Command Text''.
-
 # Refactor / extract the console ''input and validation functionality'' for different types of Entities to separate '''''Utility''' classes'', to be invoked by the ''Commands'' implemented in previous point.
+
+# The text for different Menu items should be read from a ''text file called '''menus.txt''''' containing each menu option text on a separate line in format: ''COMMAND = Command Text''.
 
 # Implement '''''lightweight persistence''''' for all your Entity data by '''Object serialization and de-serialization''' using ''ObjectInputStream/ObjectOutputStream'' to/from a file called '''invoices.db'''. All Entities state should be read from the file in the initialization stage of your program, before presenting the Menus, as well as in response to a ''Load Data'' Command. The state of your Entities should be written to the file in response to ''Save Data'' Command as well as before exiting the program automatically.
  
