@@ -6,6 +6,11 @@
 
 # Implement all console text input/output '''''Menu''' and '''View''' classes'' necessary to create, present, update and delete all types of Entities (following the MVC pattern). Use ''Command'' design pattern to implement the necessary actions. The command actions implementation should delegate the execution of business logic to the appropriate Controller methods (implemented in previous point).
 
+# Refactor / extract the console ''input and validation functionality'' for different types of Entities to separate '''''Utility''' classes'', to be invoked by the ''Commands'' implemented in previous point.
+
+# Implement '''''lightweight persistence''' for all your Entity data'' by '''Object serialization and de-serialization''' using ''ObjectInputStream/ObjectOutputStream'' to/from a file called '''invoices.db'''. 
+ 
+
 Refactor / implement all Controller classes with input and validation logic for each model (entity) class you have implemented.
 
 Create the project summary document using [https://github.com/iproduct/course-java-web-development/blob/master/docs/project_summary.docx this course project template]. More information about projects is available in [https://github.com/iproduct/course-java-web-development/blob/master/docs/Progjects%20and%20Requirements%20Specification.pdf this presentation]. The domain to be modeled by each course project should include all domain objects (entities) specified in the project description Wiki page.
