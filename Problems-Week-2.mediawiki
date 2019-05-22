@@ -1,10 +1,12 @@
 == Problems Week 2 ==
 
-# Refactor your course project from week 1: Create Entity Repositories - extract Entity (domain, model) classes ''Create-Read-Update-Delete (CRUD)'' logic into separate ''Repository (DAO)'' classes for each ''top level Entity class (domain aggregate in terms of Domain Driven Design)''.
+# Refactor your course project from week 1: Create '''Entity Repositories''' - extract Entity (domain, model) classes ''Create-Read-Update-Delete (CRUD)'' logic into separate ''Repository (DAO)'' classes for each ''top level Entity class (domain aggregate in terms of Domain Driven Design)''.
 
+# Refactor / implement all '''''Controller (Service)''' classes'' in a way that they delegate all Entity CRUD operations to the Repository (DAO) classes.
 
+# Implement all console text input/output '''''Menu''' and '''View''' classes'' necessary to create, present, update and delete all types of Entities (following the MVC pattern). Use ''Command'' design pattern to implement the necessary actions 
 
-Implement all Controller classes with input and validation logic for each model (entity) class you have implemented.
+Refactor / implement all Controller classes with input and validation logic for each model (entity) class you have implemented.
 
 Create the project summary document using [https://github.com/iproduct/course-java-web-development/blob/master/docs/project_summary.docx this course project template]. More information about projects is available in [https://github.com/iproduct/course-java-web-development/blob/master/docs/Progjects%20and%20Requirements%20Specification.pdf this presentation]. The domain to be modeled by each course project should include all domain objects (entities) specified in the project description Wiki page.
 
