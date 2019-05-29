@@ -4,8 +4,7 @@
 
 # Refactor your domain services layer to use the new Spring Data repositories from previous task. Use Spring @Service stereotype annotation.
 
-# Implement Spring @RestController web services with ''Create-Read-Update-Delete (CRUD)'' functionalities for all your  
-''top level Entity classes (domain aggregates in terms of Domain Driven Design)''.
+# Implement Spring @RestController web services with ''Create-Read-Update-Delete (CRUD)'' functionalities for all your ''top level Entity classes (domain aggregates in terms of Domain Driven Design)''.
 
 # Implement services health check with ''actuator'' and services client testing web UI and REST (JSON API) documentation with ''Swagger 2'' and Spring. 
 
