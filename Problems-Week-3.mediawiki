@@ -8,6 +8,6 @@
 
 # Implement services health check with ''actuator'' and services client testing web UI and REST (JSON API) documentation with ''Swagger 2'' and Spring. 
 
-# Test the services CRUD operations from command line too with '''curl''' (you can take the curl commands from Swagger UI).
+# Test the services CRUD operations from command line too with '''curl''' (you can take the '''curl''' commands from Swagger UI).
 
 
