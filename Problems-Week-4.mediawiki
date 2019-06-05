@@ -1,0 +1,4 @@
+== Problems Week 4 ==
+
+# Refactor your course project from week 3: by reusing the domain services, create your project front-end as a '''dynamic web application''' using your preferred web presentation technology ('''JSP, Thymeleaf or React.js''').
+
