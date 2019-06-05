@@ -10,5 +10,5 @@
 
 * Add top level views as options to a main menu (e.g. '''Bootstrap''' horizontal '''Navbar''' component), allowing to present the corresponding views/forms.
 
-* Implement a form for logging the user into application using username and password. Keep the logged user info into the '''''HttpSession'''''. Implement a 'Logout' button into your main menu invalidating the session.
+* Implement a form for logging the user into application using ''username'' and ''password''. Keep the logged user info into the '''''HttpSession'''''. Implement a '''''Logout''''' button into your main menu invalidating the session.
 
