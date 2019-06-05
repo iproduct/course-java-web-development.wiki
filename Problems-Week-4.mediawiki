@@ -4,7 +4,7 @@
 
 * Create templates/fragments for the pages head, foot and menu (example with '''Thymeleaf''' was provided during last session). For '''JSP''' example see [https://github.com/iproduct/course-java-web-development/tree/master/24-webmvc-forms-files-jsp]).
 
-* Integrate your preferred styling framework (like Bootstrap or Materialize) into the developed web pages views, by using '''''Spring webjars''''' technology (example was provided during last session).
+* Integrate your preferred styling framework (like Bootstrap or Materialize) into the developed web pages/views, by using '''''Spring webjars''''' technology (example was provided during last session).
 
 * Develop CRUD front-end (forms, views) for all your project entities (domain objects).
 
