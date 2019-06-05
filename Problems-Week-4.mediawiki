@@ -1,6 +1,6 @@
 == Problems Week 4 ==
 
-# Refactor your course project from week 3: by reusing the domain services, create your project front-end as a '''dynamic web application''' using your preferred web presentation technology ('''JSP, Thymeleaf or React.js''').
+# Refactor your course project from week 3: by reusing the domain services, create your project front-end as a '''dynamic web application''' using your preferred web presentation technology ('''JSP, Thymeleaf''' or '''React.js''').
 
 * Create templates/fragments for the pages head, foot and menu (example with '''Thymeleaf''' was provided during last session). For '''JSP''' example see [https://github.com/iproduct/course-java-web-development/tree/master/24-webmvc-forms-files-jsp]).
 
