@@ -1,5 +1,8 @@
 # IPT Course Java Web Development
 
+Instructor: Trayan Iliev
+E-mail: t_iliev@ fmi.uni-sofia.bg 
+
 ## Course Program
 
 1.	Java fundamentals – Stack and Heap (quick review), Literals, assignments and variables, Scope, Garbage collection, Handling exceptions, Common exceptions and errors – 4 h
