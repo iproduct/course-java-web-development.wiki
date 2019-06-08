@@ -1,7 +1,7 @@
 # IPT Course Java Web Development
 
-Instructor: Trayan Iliev
-E-mail: t_iliev@ fmi.uni-sofia.bg 
+'''Instructor: Trayan Iliev'''<br>
+'''E-mail: t_iliev@ fmi.uni-sofia.bg'''
 
 ## Course Program
 
