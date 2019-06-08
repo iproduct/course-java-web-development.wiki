@@ -39,6 +39,8 @@
 
 # Unit testing with JUnit. Object mocking. – 8 h
 
+# [https://github.com/iproduct/course-java-web-development/wiki/Linux-and-Jenkins-Recommended-Materials Linux and Jenkins (CI/CD) Recommended Materials]
+
 
 === Open Source Learning Resources / Textbooks ===
 * '''TIJ4''': Thinking in Java - 4th edition, Bruce Eckel - [https://archive.org/details/TIJ4CcR1]
