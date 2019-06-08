@@ -9,8 +9,7 @@
 
 # OOP principles – Encapsulation, Inheritance and Polymorphism, Overriding / Overloading – 4 h
 
-# String Processing, Data Formatting, Resource Bundles, Regular Expressions – java.util and java.math, StringTokenizer, Date/Calendar,
-Locale, Random, Optional, Observable, Observable interface, BigDecimal – 6 h
+# String Processing, Data Formatting, Resource Bundles, Regular Expressions – java.util and java.math, StringTokenizer, Date/Calendar, Locale, Random, Optional, Observable, Observable interface, BigDecimal – 6 h
 
 # Generics and Collections – toString(), hashCode(), and equals(), Collections Overview, Collection interfaces, Sorted collections, Comparators, Using Collections, Generic Types – 6 h
 
