@@ -2,4 +2,7 @@
 
 === Linux & Shell Commands ===
 * [https://www.engineersgarage.com/tutorials/linux-introduction-file-system-shell-installation Brief introduction to Linux file system and basic shell commands]
+=== CI / CD with Jenkins ===
+* [https://www.tutorialspoint.com/jenkins/index.htm Jenkins tutorial at TutorialsPoint]
+* [https://jenkins.io/doc/tutorials/build-a-java-app-with-maven/ Official Jenkins tutorial: Build a Java app with Maven]
 
