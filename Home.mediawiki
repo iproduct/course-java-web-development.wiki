@@ -1,7 +1,7 @@
 == IPT Course Java Web Development ==
 
 '''Instructor: Trayan Iliev'''<br>
-'''E-mail: t_iliev@ fmi.uni-sofia.bg'''
+'''E-mail: t_iliev@ iproduct.org'''
 
 === Course Program ===
 
