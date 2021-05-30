@@ -4,14 +4,21 @@
 '''E-mail: t_iliev@ iproduct.org'''
 
 === Course Program ===
+# Java Collections & Generics
 
-# Java fundamentals – Stack and Heap (quick review), Literals, assignments and variables, Scope, Garbage collection, Handling exceptions, Common exceptions and errors – 4 h
+# Java Reflection By Example
 
-# OOP principles – Encapsulation, Inheritance and Polymorphism, Overriding / Overloading – 4 h
+# Exceptions handling
+
+# Functional programming using lambdas and Stream API
+
+# OOP principles – Abstraction, Encapsulation, Inheritance and Polymorphism, Overriding / Overloading
+
+# SOLID principles - Single responsibility, Open–closed, Liskov substitution, Interface segregation & Dependency inversion principles
 
 # String Processing, Data Formatting, Resource Bundles, Regular Expressions – java.util and java.math, StringTokenizer, Date/Calendar, Locale, Random, Optional, Observable, Observable interface, BigDecimal – 6 h
 
-# Generics and Collections – toString(), hashCode(), and equals(), Collections Overview, Collection interfaces, Sorted collections, Comparators, Using Collections, Generic Types – 6 h
+
 
 # Java I/O (Files, Streams) – I/O basics, AutoCloseable, Closeable and Flushable interfaces, I/O exceptions, Serialization, java.io. and nio – 8 h
 
