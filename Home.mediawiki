@@ -71,3 +71,7 @@
 * '''ODS''': Open Data Structures (in Java), Pat Morin - [http://opendatastructures.org/ods-java.pdf]
 * '''JD''': Java Data, Particle - [http://www.theparticle.com/javadata2.html]
 * '''OJT''': Oracle Java tutorials - [https://docs.oracle.com/javase/tutorial/index.html]
+
+----
+Copyright © 2003-2021 IPT - Intellectual Products & Technologies. All rights reserved.
+
