@@ -1,5 +1,7 @@
 == Problems Week 1 ==
 
+=== Problem 1 ===
+
 # Create the project summary document using [https://github.com/iproduct/course-java-web-development/blob/master/docs/project_summary.docx this course project template]. More information about projects is available in [https://github.com/iproduct/course-java-web-development/blob/master/docs/Progjects%20and%20Requirements%20Specification.pdf this presentation]. The domain to be modeled by each course project should include all domain objects (entities) specified in the project description Wiki page.
 
 # Create UML Design class diagram using StarUML, including all domain (Entity, Model) classes from project description, with their attributes and relationships. Export it as JPEG image.
