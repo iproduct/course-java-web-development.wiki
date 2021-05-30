@@ -25,9 +25,11 @@
 
 # Design patterns: Builder, Factory, Dependency Injection, MVC pattern, Adapter pattern
 
-# Threads & Concurrency: multi-threading, thread safety & synchronization
+# Threads & concurrency: multi-threading, thread safety & synchronization
 
-# Build tools (basics) – Ant vs Maven vs Gradle, practical examples – 4 h
+# Build tools basics – Maven & Gradle
+
+#
 
 # WWW – WWW introduction (IP addresses, Ports, DNS, Proxy, Hosts file), Cookies, HTTP, Ajax – 4 h
 
