@@ -33,15 +33,15 @@ The ''Administrators'' should be able to add new ''Products'' and fulfill or can
 * ''id'' (generated automatically) - long number;
 * ''customer'' - the ''Customer'' that has placed the ''Order'';
 * ''closingDate'' - date of ''Order'' closing (completion or cancellation);
-* ''positions'' - list of all ''Positions'' included in the ''Order'', read further for details;
+* ''orderLines'' - list of all ''OrderLines'' included in the ''Order'', read further for details;
 * ''description'' (optional) - string 10 - 500 characters long allowing the ''Customer'' to add further instructions about the ''Order'' fulfillment;
 * ''created'' (generated automatically) - time stamp of the moment the entity was created;
 * ''modified'' (generated automatically) - time stamp of the moment the entity was last modified;
 
 
-Each '''Position''' should have the following attributes:
+Each '''OrderLine''' should have the following attributes:
 * ''id'' (generated automatically) - long number;
-* ''order'' - the ''Order'' this ''Position'' belongs to;
+* ''order'' - the ''Order'' this ''OrderLine'' belongs to;
 * ''product'' - the ''Product'' ordered;
 * ''quantity'' - real number, the quantity of the ''Product'' purchased;
 * ''price'' (optional) - real number with double precision, should be taken from ''Product'' entity, if missing;
@@ -76,7 +76,9 @@ Each '''Comment''' should have the following attributes:
 * ''created'' (generated automatically) - time stamp of the moment the entity was created;
 * ''modified'' (generated automatically) - time stamp of the moment the entity was last modified;
 
-In addition to the above described functionality, the web application should allow to ''manage (add, browse, view, edit, and delete)'' different types of ''Users'', ''Orders'', ''Positions'', ''Products'', and ''Comments'', according to the privileges (role) of the logged-in ''User'', as described above. All input data should be validated according to the above specified requirements. For further questions and clarification - please ask the instructor.
+In addition to the above described functionality, the web application should allow to ''manage (add, browse, view, edit, and delete)'' different types of ''Users'', ''Orders'', ''OrderLines'', ''Products'', and ''Comments'', according to the privileges (role) of the logged-in ''User'', as described above. All input data should be validated according to the above specified requirements. For further questions and clarification - please ask the instructor.
+
+
 
 
 ----
