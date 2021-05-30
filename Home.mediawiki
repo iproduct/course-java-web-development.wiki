@@ -29,21 +29,39 @@
 
 # Build tools basics – Maven & Gradle
 
-#
+# Working with Git - repositories, commands, branches, pull requests, resolving conflicts
 
-# WWW – WWW introduction (IP addresses, Ports, DNS, Proxy, Hosts file), Cookies, HTTP, Ajax – 4 h
+# Structured Query Language (SQL) - databases and schemas, primary and foreign keys, relations and constraints, DDL and DML, joins, indexes, transactions
 
-# Servlet container, Servlets, JSPs – Intro, web.xml, Servlets, Session management and Object scope, Filters, Listeners, JSPs & Expression Language (EL), Tags (JSTL) – 8 h
+# Java DataBase Connectivity (JDBC) - step by step tutorial
 
-# Serialization & deserialization (JAXB) – 4 h
+# Object to Relational Mapping (ORM) using Java Persistence API (JPA) - mapping annotations, JPA API, JPQL, Criteria API
 
-# Web Services (Soap, Rest, XML, JSON) – Popular Java libraries (Axis2, Jackson…) – 14 h
+# Hypertext Transfer Protocol (HTTP) - methods, request, response, status codes, headers, Secure HTTP (HTTPS), cookies and sessions
 
-# Introduction to Spring. DI, AOP and MVC – 14 h
+# Servlet container, Servlets, JSPs – intro, web.xml, Servlets, Listeners, JSPs & Expression Language (EL), tags libraries (JSTL)
 
-# Popular Patterns – Singleton, Adapter, Proxy, Builder, Factory, Command, Strategy, Observer, Decorator, SOLID principles: https://en.wikipedia.org/wiki/SOLID_(object-oriented_design) – 4 h
+# Spring Boot - creating a simple REST API project
 
-# Relational databases – Fundamentals (ACID), relations, transactions, indexes, triggers, views, relational algebra and SQL queries – 8 h
+# Using REST Clients - Postman/Insomnia
+
+# Spring Basics - beans and contexts, DI, bean lookup, annotation-based, xml, and programmatic configuration, working with properties, bean stereotypes and annotations, controllers, services and repositories
+
+# ORM using Spring MVC and Hibernate
+
+# ORM using Spring Data JPA
+
+# ODM using Spring Data Mongo
+
+# Web APIs - services and microservices, Domain Driven Design (DDD), domain repositories and services, web services, Spring MVC + Spring Data implementation, interceptors
+
+# Spring Security - Web API security configuration, using JWT authentication, method level security
+
+# Testing Spring MVC Web APIs - using @SpringBootTest, MockMvc, @MockBean, @WithMockUser, WebTestClient, etc.
+
+# Building SOAP services and clients with Spring - XML Schema Definition (XSD), Java API for XML Binding (JAXB), SOAP, implementing SOAP services and clients using Spring-WS and Spring Boot, SOAP UI, mocking
+
+# Linux on a VM, Docker containers, Jenkins 
 
 # Unit testing with JUnit. Object mocking. – 8 h
 
