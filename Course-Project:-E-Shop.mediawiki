@@ -1,4 +1,4 @@
-== Project 2: E-Shop ==
+== Project Domain Description: E-Shop ==
 
 The main goal of the project is to implement a ''web application'' allowing the ''Users'' (''Customers'' and ''Administrators'') to register, and buy from a web-shop different types of ''goods'' online, and share their experience about bought ''Products'' using ''Comments''.
 
