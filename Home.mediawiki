@@ -4,6 +4,7 @@
 '''E-mail: t_iliev@ iproduct.org'''
 
 === Course Program ===
+
 # Java Collections & Generics
 
 # Java Reflection By Example
@@ -16,17 +17,15 @@
 
 # SOLID principles - Single responsibility, Open–closed, Liskov substitution, Interface segregation & Dependency inversion principles
 
-# String Processing, Data Formatting, Resource Bundles, Regular Expressions – java.util and java.math, StringTokenizer, Date/Calendar, Locale, Random, Optional, Observable, Observable interface, BigDecimal – 6 h
+# Unit testing using JUnit5
 
+# Java IO - files, streams, novelties in NIO 2
 
+# Object serialization and marshalling
 
-# Java I/O (Files, Streams) – I/O basics, AutoCloseable, Closeable and Flushable interfaces, I/O exceptions, Serialization, java.io. and nio – 8 h
+# Design patterns: Builder, Factory, Dependency Injection, MVC pattern, Adapter pattern
 
-# Threads & Concurrency – Defining, Instantiating, and Starting Threads, Synchronizing Code, Thread Problems, Immutable classes – 8 h
-
-# Functional programming and lambda expressions – Fundamentals, Functional interfaces, Method references, Constructor references – 4 h
-
-# The Stream API – Stream basics, reduction operations, mapping, collecting, iterators – 4 h
+# Threads & Concurrency: multi-threading, thread safety & synchronization
 
 # Build tools (basics) – Ant vs Maven vs Gradle, practical examples – 4 h
 
