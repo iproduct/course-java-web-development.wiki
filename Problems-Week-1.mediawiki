@@ -82,15 +82,9 @@ In addition to the above described functionality, the web application should all
 
 === Problem 1 ===
 
+# Create new Java project with IntelliJ for your classes. 
 
-
-# Create the project summary document using [https://github.com/iproduct/course-java-web-development/blob/master/docs/project_summary.docx this course project template]. More information about projects is available in [https://github.com/iproduct/course-java-web-development/blob/master/docs/Progjects%20and%20Requirements%20Specification.pdf this presentation]. The domain to be modeled by each course project should include all domain objects (entities) specified in the project description Wiki page.
-
-# Create UML Design class diagram using StarUML, including all domain (Entity, Model) classes from project description, with their attributes and relationships. Export it as JPEG image.
-
-# Create UML Analysis class diagram including all domain (Entity, Model) classes, together with additional Controller and View classes you propose for the project, according to MVC pattern. Following stereotypes should be used: <<controll>> - business logic, <<entity>> - data, <<boundary>> - user interface views. The attributes in analysis class diagram can be suppressed for better readability. Export it as JPEG image.
-
-# Create new Eclipse Java project for your course project. Create all domain (Entity, Model) classes as proposed in the project description in model package. You can change and improve the model classes as necessary.
+# Create all domain (Entity, Model) classes as proposed in the section "Problem Domain Description: E-Shop" in a model package. You can change and improve the model classes as necessary.
 
 # Implement all Controller classes with input and validation logic for each model (entity) class you have implemented.
 
